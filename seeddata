@@ -1,0 +1,9 @@
+INSERT INTO events (title, description, event_date, image_url, tier) VALUES
+('Free Concert Night', 'A free live music event for all.', '2025-08-10T19:00:00Z', 'Free Concert Night.jpg', 'free'),
+('Indie Band Showcase', 'Local indie bands performing.', '2025-08-15T20:00:00Z', 'Indie Band Showcase.jpg', 'free'),
+('Silver Lounge Access', 'Exclusive lounge for Silver members.', '2025-09-01T18:00:00Z', 'Silver Lounge Access,jpg', 'silver'),
+('VIP Meet & Greet', 'Meet artists before the show.', '2025-09-05T17:00:00Z', 'VIP Meet & Greet.jpg', 'silver'),
+('Gold Backstage Tour', 'Backstage access to the concert.', '2025-10-10T16:00:00Z', 'Gold Backstage Tour.jpg', 'gold'),
+('Private Dinner with Artist', 'Dine with the headliner.', '2025-10-15T19:30:00Z', 'Private Dinner with Artist.jpg', 'gold'),
+('Platinum All-Access Pass', 'Full access to all events.', '2025-11-01T10:00:00Z', 'Platinum All-Access Pass.jpg', 'platinum'),
+('Helicopter Arrival Experience', 'Arrive like a star.', '2025-11-05T14:00:00Z', 'Helicopter Arrival Experience.jpg', 'platinum');

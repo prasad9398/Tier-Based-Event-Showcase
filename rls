@@ -1,0 +1,10 @@
+CREATE POLICY "User can view own tier or lower"
+ON events FOR SELECT
+USING (
+  CASE
+    WHEN get_user_tier() = 'platinum' THEN true
+    WHEN get_user_tier() = 'gold' THEN tier IN ('free', 'silver', 'gold')
+    WHEN get_user_tier() = 'silver' THEN tier IN ('free', 'silver')
+    ELSE tier = 'free'
+  END
+);
